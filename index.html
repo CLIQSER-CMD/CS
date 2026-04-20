@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexGen Computing - Premium Storefront</title>
+    <meta name="description" content="Purchase premium desktop computers with our interactive 3D viewer.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <!-- Import map for Three.js -->
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+                "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+            }
+        }
+    </script>
+</head>
+<body>
+    <header class="main-header">
+        <div class="logo">NexGen</div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products" class="active">Products</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <button class="btn-secondary">Log In</button>
+    </header>
+
+    <main>
+        <section id="products" class="product-section">
+            <div class="background-effect"></div>
+            <div class="background-effect-2"></div>
+            
+            <div class="product-container">
+                <div class="product-viewer">
+                    <canvas id="webgl"></canvas>
+                    <div class="loading-overlay" id="loading">
+                        <div class="spinner"></div>
+                        <p>Loading 3D Model...</p>
+                    </div>
+                    <div class="viewer-instructions">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2z"></path><path d="m15 9-3 3 3 3"></path><path d="M9 9v6"></path></svg>
+                        <span>Drag to rotate · Scroll to zoom</span>
+                    </div>
+                </div>
+                
+                <div class="product-details">
+                    <div class="badge">New Arrival</div>
+                    <h1 class="product-title">NexGen <span>Pro Station</span></h1>
+                    <p class="product-description">
+                        Experience uncompromised power with the Pro Station. Engineered for peak performance, 
+                        seamless multitasking, and incredible visual fidelity. Designed to look as good as it plays.
+                    </p>
+                    
+                    <ul class="specs-list">
+                        <li>
+                            <span class="spec-label">Processor</span>
+                            <span class="spec-value">Ryzen 9 7950X</span>
+                        </li>
+                        <li>
+                            <span class="spec-label">Graphics</span>
+                            <span class="spec-value">RTX 4090 24GB</span>
+                        </li>
+                        <li>
+                            <span class="spec-label">Memory</span>
+                            <span class="spec-value">64GB DDR5</span>
+                        </li>
+                    </ul>
+
+                    <div class="purchase-area">
+                        <div class="price-container">
+                            <span class="price">$45</span>
+                            <span class="price-suffix">.00</span>
+                        </div>
+                        <button class="btn-primary">
+                            <span>Add to Cart</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script type="module" src="main.js"></script>
+</body>
+</html>
